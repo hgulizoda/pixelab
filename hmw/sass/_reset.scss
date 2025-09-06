@@ -1,0 +1,81 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: $poppins;
+}
+
+html {
+  font-size: 10px;
+  @media (max-width: 1060px) {
+    font-size: 8px;
+  }
+  @media (max-width: 700px) {
+    font-size: 6px;
+  }
+  @media (max-width: 400px) {
+    font-size: 5px;
+  }
+  body {
+    background-color: $primary-white;
+    .container {
+      max-width: 1170px;
+      margin-inline: auto;
+      @media (max-width: 1200px) {
+        max-width: 90%;
+      }
+      .btn {
+        padding: 1rem 3rem;
+        border-radius: 10px;
+        transition: all 0.3s;
+        font-size: 1.8rem;
+        &.orange {
+          background-color: $primary-orange;
+          border: 1px solid $primary-orange;
+          color: $primary-white;
+          &:hover {
+            background-color: transparent;
+            color: $primary-black;
+          }
+        }
+        &.transparent {
+          background-color: transparent;
+          color: $primary-black;
+          &:hover {
+            font-weight: 700;
+          }
+        }
+        &.different {
+          border-radius: 100px;
+          border: 2px solid #ebeaed;
+          font-size: 1.6rem;
+          color: $lighter-blue;
+        }
+      }
+      .subtitle {
+        font-weight: 500;
+        font-style: Bold;
+        font-size: 1.4rem;
+        line-height: 28.5px;
+        letter-spacing: 105%;
+        text-align: center;
+        color: $light-gray;
+      }
+      h2 {
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 5.2rem;
+        line-height: 2.8rem;
+        text-align: center;
+        color: $dark-blue;
+      }
+      h3 {
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 3rem;
+        line-height: 2.8rem;
+        text-align: center;
+      }
+    }
+  }
+}

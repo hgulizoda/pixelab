@@ -1,0 +1,220 @@
+.hero {
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    align-items: center;
+  }
+  &-left {
+    width: 50%;
+    @media (max-width: 1024px) {
+      width: 100%;
+      text-align: center;
+    }
+    h1 {
+      font-weight: 800;
+      font-style: Heavy;
+      font-size: 7rem;
+      line-height: 120%;
+      color: $dark-blue;
+    }
+    p {
+      margin-block: 4rem 6.6rem;
+      font-weight: 500;
+      font-size: 2.2rem;
+      line-height: 140%;
+    }
+    &_buttons {
+      @media (max-width: 1024px) {
+        justify-content: center;
+        margin-bottom: 4rem;
+      }
+      .btn.transparent {
+        position: relative;
+        gap: 4rem;
+      }
+      .circle {
+        width: 3rem;
+      }
+      .play {
+        position: absolute;
+        width: 4rem;
+        left: 4rem;
+      }
+    }
+  }
+  &-right {
+    width: 50%;
+    @media (max-width: 1024px) {
+      width: 100%;
+    }
+    display: flex;
+    justify-content: right;
+    position: relative;
+
+    &_img {
+      height: 100%;
+      transform: translateX(12rem);
+      object-fit: cover;
+      @media (max-width: 980px) {
+        transform: translateX(10rem);
+      }
+    }
+    &_position {
+      .img {
+        width: 90%;
+        top: 4rem;
+        right: 0;
+        position: absolute;
+        transform: translateX(4rem);
+        z-index: -1;
+      }
+      .bar {
+        position: absolute;
+        width: 20rem;
+        padding: 1.7rem 1.5rem;
+        box-shadow: 0px 2.77px 2.21px 0px #00000005,
+          0px 6.65px 5.32px 0px #00000007, 0px 12.52px 10.02px 0px #00000009,
+          0px 22.34px 17.87px 0px #0000000b, 0px 41.78px 33.42px 0px #0000000d,
+          0px 100px 80px 0px #00000012;
+        border-radius: 12px;
+
+        b {
+          font-size: 1.4rem;
+        }
+        p {
+          font-size: 1.2rem;
+          color: $light-gray;
+          span {
+            font-weight: 700;
+            color: $primary-black;
+            margin-right: 1rem;
+          }
+        }
+        .bottom {
+          display: flex;
+          gap: 1rem;
+          align-items: center;
+          margin-top: 0.9rem;
+        }
+        &.second {
+          bottom: 20rem;
+          left: 2rem;
+          img {
+            width: 1.4rem;
+          }
+        }
+        &.first {
+          width: 27rem;
+          gap: 2rem;
+          left: 7rem;
+          top: 2rem;
+          .bigImg {
+            width: 4rem;
+          }
+          .img {
+            width: 1.4rem;
+          }
+        }
+      }
+    }
+  }
+}
+
+.vision {
+  margin-bottom: 18rem;
+
+  h2 {
+    margin-block: 1.9rem 10rem;
+  }
+  &-divs {
+    justify-content: space-between;
+    @media (max-width: 950px) {
+      flex-wrap: wrap;
+    }
+    gap: 5rem;
+
+    &_column {
+      border-radius: 2.8rem;
+      padding: 4rem 3rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      box-shadow: 0px 2.77px 2.21px 0px #00000005,
+        0px 6.65px 5.32px 0px #00000007, 0px 12.52px 10.02px 0px #00000009,
+        0px 22.34px 17.87px 0px #0000000b, 0px 41.78px 33.42px 0px #0000000d,
+        0px 100px 80px 0px #00000012;
+      img {
+        width: 7rem;
+      }
+      h3 {
+        margin-block: 4rem 3rem;
+        width: 100%;
+      }
+      p {
+        font-size: 1.8rem;
+        font-weight: 300;
+        line-height: 2.8rem;
+        letter-spacing: 0px;
+        text-align: center;
+        margin-bottom: 2.8rem;
+      }
+      .video {
+        width: 9rem;
+      }
+    }
+  }
+}
+
+.components {
+  justify-content: space-between;
+  @media (max-width: 600px) {
+    flex-direction: column;
+  }
+  &-content {
+    @media (max-width: 950px) {
+      width: 100%;
+    }
+    font-family: $sans;
+    width: 25%;
+    height: unset;
+    margin-block: 1.7rem 2.5rem;
+    h5 {
+      font-weight: 500;
+      font-size: 2.2rem;
+      line-height: 3.2rem;
+      letter-spacing: 0px;
+      color: $lighter-blue;
+    }
+    p {
+      font-size: 1.6rem;
+      line-height: 2.6rem;
+      letter-spacing: 0px;
+      color: $light-gray;
+      margin-block: 4rem 7rem;
+    }
+  }
+  &-vid {
+    @media (max-width: 950px) {
+      width: 100%;
+    }
+
+    width: 60%;
+    margin-bottom: 14rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    .circle {
+      position: absolute;
+      width: 8rem;
+      height: 8rem;
+      background-color: $secondary-blue;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+}
